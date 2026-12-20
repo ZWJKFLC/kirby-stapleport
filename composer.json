@@ -1,0 +1,24 @@
+{
+    "name": "stapleport/kirby-stapleport",
+    "description": "Accept fixed crypto tips with a KirbyTag and a self-hosted Stapleport Collect checkout.",
+    "version": "1.0.0",
+    "type": "kirby-plugin",
+    "license": "ISC",
+    "keywords": ["kirby-plugin", "kirby-cms", "kirby6", "tips", "stapleport"],
+    "authors": [{"name": "Stapleport", "homepage": "https://stapleport.com"}],
+    "homepage": "https://github.com/ZWJKFLC/kirby-stapleport",
+    "support": {
+        "issues": "https://github.com/ZWJKFLC/kirby-stapleport/issues",
+        "email": "agent@stapleport.com"
+    },
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*",
+        "ext-pdo_sqlite": "*",
+        "getkirby/composer-installer": "^1.2.1"
+    },
+    "extra": {
+        "installer-name": "stapleport",
+        "kirby": {"compatible": "^6.0"}
+    }
+}
