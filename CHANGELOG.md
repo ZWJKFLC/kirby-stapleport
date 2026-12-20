@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+Keep the countdown on one line at tablet widths.
+
 ## 1.0.0
 
 - Added the `(stapleport: tip)` KirbyTag for fixed USD and EUR tips.

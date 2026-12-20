@@ -35,3 +35,4 @@ footer a{white-space:nowrap}
 #badge{font-size:46px;color:#00624f}
 @media(max-width:760px){body{padding:0 12px 16px;max-width:540px}header{height:64px}main{display:block}section,article{padding:23px}h1{margin-top:20px}#note,#rate,#state{margin:10px 0 0;font-size:14px}#state{padding-top:10px}#qr{width:112px;height:112px}button{font-size:14px}h2{margin:0;font-size:20px}}
 #rate{white-space:pre-line}
+time{flex:none;white-space:nowrap}

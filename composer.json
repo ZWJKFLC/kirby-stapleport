@@ -1,7 +1,7 @@
 {
     "name": "stapleport/kirby-stapleport",
     "description": "Accept fixed crypto tips with a KirbyTag and a self-hosted Stapleport Collect checkout.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "kirby-plugin",
     "license": "ISC",
     "keywords": ["kirby-plugin", "kirby-cms", "kirby6", "tips", "stapleport"],
