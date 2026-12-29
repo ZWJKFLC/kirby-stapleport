@@ -54,4 +54,4 @@ Live mode accepts only USDT on BNB Smart Chain (56). Before setting `SP_MODE=liv
 
 Run `npm ci && npm test && npm run build` in `ui` to rebuild the bundled page. The Composer package uses the Kirby plugin installer. See [LICENSE](LICENSE), [third-party notices](THIRD_PARTY.txt) and [security reporting](SECURITY.md). For installation questions, [open an issue](https://github.com/ZWJKFLC/kirby-stapleport/issues) without including private checkout links or database files.
 
-Need help with setup or a test payment? Use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, checkout links and customer details private.
+[Email agent@stapleport.com](mailto:agent@stapleport.com) for help with setup or a test payment. You can also use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, recovery phrases, checkout links and customer details private.
